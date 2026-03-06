@@ -1,0 +1,123 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-03-01",
+  "categories": {
+    "object_animation": [
+      { "id": "basic", "label": "基礎動畫" },
+      { "id": "attention", "label": "強調動畫" },
+      { "id": "entrance", "label": "進場動畫" }
+    ],
+    "particle_effect": [
+      { "id": "celebration", "label": "慶祝" },
+      { "id": "magic", "label": "魔法" },
+      { "id": "elemental", "label": "元素" },
+      { "id": "weather", "label": "天氣" }
+    ]
+  },
+  "animations": [
+    {
+      "id": "rotate_loop",
+      "type": "object_animation",
+      "category": "basic",
+      "name": "旋轉循環",
+      "file": "/assets/animation/templates/rotate_loop.json",
+      "icon": "🔄"
+    },
+    {
+      "id": "bounce",
+      "type": "object_animation",
+      "category": "basic",
+      "name": "彈跳",
+      "file": "/assets/animation/templates/bounce.json",
+      "icon": "⬆️"
+    },
+    {
+      "id": "float",
+      "type": "object_animation",
+      "category": "basic",
+      "name": "漂浮",
+      "file": "/assets/animation/templates/float.json",
+      "icon": "🌊"
+    },
+    {
+      "id": "pulse",
+      "type": "object_animation",
+      "category": "attention",
+      "name": "脈衝縮放",
+      "file": "/assets/animation/templates/pulse.json",
+      "icon": "💫"
+    },
+    {
+      "id": "swing",
+      "type": "object_animation",
+      "category": "attention",
+      "name": "左右搖擺",
+      "file": "/assets/animation/templates/swing.json",
+      "icon": "↔️"
+    },
+    {
+      "id": "fade_in",
+      "type": "object_animation",
+      "category": "entrance",
+      "name": "淡入出現",
+      "file": "/assets/animation/templates/fade_in.json",
+      "icon": "✨"
+    },
+    {
+      "id": "scale_in",
+      "type": "object_animation",
+      "category": "entrance",
+      "name": "縮放進場",
+      "file": "/assets/animation/templates/scale_in.json",
+      "icon": "🎯"
+    },
+    {
+      "id": "confetti",
+      "type": "particle_effect",
+      "category": "celebration",
+      "name": "彩色紙屑",
+      "file": "/assets/animation/particles/confetti.json",
+      "icon": "🎊"
+    },
+    {
+      "id": "sparkle",
+      "type": "particle_effect",
+      "category": "magic",
+      "name": "閃閃星光",
+      "file": "/assets/animation/particles/sparkle.json",
+      "icon": "⭐"
+    },
+    {
+      "id": "fire",
+      "type": "particle_effect",
+      "category": "elemental",
+      "name": "火焰",
+      "file": "/assets/animation/particles/fire.json",
+      "icon": "🔥"
+    },
+    {
+      "id": "snow",
+      "type": "particle_effect",
+      "category": "weather",
+      "name": "飄雪",
+      "file": "/assets/animation/particles/snow.json",
+      "icon": "❄️"
+    },
+    {
+      "id": "bubble",
+      "type": "particle_effect",
+      "category": "magic",
+      "name": "泡泡上升",
+      "file": "/assets/animation/particles/bubble.json",
+      "icon": "🫧"
+    },
+    {
+      "id": "rain",
+      "type": "particle_effect",
+      "category": "weather",
+      "name": "下雨",
+      "file": "/assets/animation/particles/rain.json",
+      "icon": "🌧️"
+    }
+  ]
+}

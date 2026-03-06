@@ -1,0 +1,37 @@
+{
+  "id": "snow",
+  "name": "飄雪",
+  "category": "weather",
+  "type": "particle_effect",
+  "description": "輕柔雪花飄落",
+  "emitter": {
+    "shape": "box",
+    "size": { "x": 3, "y": 0.1, "z": 3 },
+    "position": { "x": 0, "y": 2, "z": 0 },
+    "rate": 20,
+    "burst": false
+  },
+  "particle": {
+    "lifetime": { "min": 3, "max": 6 },
+    "startSize": { "min": 0.02, "max": 0.06 },
+    "endSize": { "min": 0.02, "max": 0.04 },
+    "startColors": ["#FFFFFF", "#E8F4FD", "#D6EAF8"],
+    "startOpacity": 0.9,
+    "endOpacity": 0.2,
+    "velocity": {
+      "x": { "min": -0.15, "max": 0.15 },
+      "y": { "min": -0.6,  "max": -0.2 },
+      "z": { "min": -0.15, "max": 0.15 }
+    },
+    "rotationSpeed": { "min": 10, "max": 60 },
+    "turbulence": 0.2,
+    "shape": "snowflake",
+    "billboard": true
+  },
+  "settings": {
+    "maxParticles": 200,
+    "loop": true,
+    "autoPlay": true,
+    "gravity": { "x": 0, "y": -0.1, "z": 0 }
+  }
+}

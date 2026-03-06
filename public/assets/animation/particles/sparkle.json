@@ -1,0 +1,37 @@
+{
+  "id": "sparkle",
+  "name": "閃閃星光",
+  "category": "magic",
+  "type": "particle_effect",
+  "description": "魔法星光閃爍",
+  "emitter": {
+    "shape": "sphere",
+    "radius": 0.5,
+    "position": { "x": 0, "y": 0, "z": 0 },
+    "rate": 15,
+    "burst": false
+  },
+  "particle": {
+    "lifetime": { "min": 0.5, "max": 1.5 },
+    "startSize": { "min": 0.03, "max": 0.08 },
+    "endSize": { "min": 0, "max": 0 },
+    "startColors": ["#FFFFFF", "#FFD700", "#FFF0A0"],
+    "startOpacity": 1,
+    "endOpacity": 0,
+    "velocity": {
+      "x": { "min": -0.2, "max": 0.2 },
+      "y": { "min": 0.1,  "max": 0.5 },
+      "z": { "min": -0.2, "max": 0.2 }
+    },
+    "rotationSpeed": { "min": 45, "max": 180 },
+    "shape": "star",
+    "billboard": true
+  },
+  "settings": {
+    "maxParticles": 100,
+    "loop": true,
+    "autoPlay": true,
+    "gravity": { "x": 0, "y": 0, "z": 0 },
+    "blendMode": "additive"
+  }
+}

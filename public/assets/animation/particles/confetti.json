@@ -1,0 +1,35 @@
+{
+  "id": "confetti",
+  "name": "彩色紙屑",
+  "category": "celebration",
+  "type": "particle_effect",
+  "description": "慶祝用彩色紙屑飄落",
+  "emitter": {
+    "shape": "box",
+    "size": { "x": 2, "y": 0.1, "z": 2 },
+    "position": { "x": 0, "y": 1.5, "z": 0 },
+    "rate": 30,
+    "burst": false
+  },
+  "particle": {
+    "lifetime": { "min": 2, "max": 4 },
+    "startSize": { "min": 0.02, "max": 0.06 },
+    "endSize": { "min": 0.01, "max": 0.03 },
+    "startColors": ["#FF6B6B", "#FFD93D", "#6BCB77", "#4D96FF", "#FF6BFF"],
+    "startOpacity": 1,
+    "endOpacity": 0,
+    "velocity": {
+      "x": { "min": -0.3, "max": 0.3 },
+      "y": { "min": -1.5, "max": -0.5 },
+      "z": { "min": -0.3, "max": 0.3 }
+    },
+    "rotationSpeed": { "min": 90, "max": 360 },
+    "shape": "rectangle"
+  },
+  "settings": {
+    "maxParticles": 200,
+    "loop": true,
+    "autoPlay": true,
+    "gravity": { "x": 0, "y": -0.5, "z": 0 }
+  }
+}

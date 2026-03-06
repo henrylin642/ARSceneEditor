@@ -1,0 +1,37 @@
+{
+  "id": "bubble",
+  "name": "泡泡上升",
+  "category": "magic",
+  "type": "particle_effect",
+  "description": "透明泡泡向上漂浮",
+  "emitter": {
+    "shape": "circle",
+    "radius": 0.4,
+    "position": { "x": 0, "y": 0, "z": 0 },
+    "rate": 8,
+    "burst": false
+  },
+  "particle": {
+    "lifetime": { "min": 2, "max": 4 },
+    "startSize": { "min": 0.04, "max": 0.12 },
+    "endSize": { "min": 0.06, "max": 0.15 },
+    "startColors": ["#AADEFF", "#C8F0FF", "#FFFFFF"],
+    "startOpacity": 0.6,
+    "endOpacity": 0,
+    "velocity": {
+      "x": { "min": -0.05, "max": 0.05 },
+      "y": { "min": 0.3,   "max": 0.7  },
+      "z": { "min": -0.05, "max": 0.05 }
+    },
+    "turbulence": 0.1,
+    "shape": "circle",
+    "billboard": true
+  },
+  "settings": {
+    "maxParticles": 60,
+    "loop": true,
+    "autoPlay": true,
+    "gravity": { "x": 0, "y": 0, "z": 0 },
+    "blendMode": "normal"
+  }
+}

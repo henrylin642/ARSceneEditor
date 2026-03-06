@@ -1,0 +1,13 @@
+{
+  "id": "bounce",
+  "name": "彈跳",
+  "category": "basic",
+  "type": "object_animation",
+  "description": "物件上下彈跳",
+  "keyframes": [
+    { "time": 0,   "properties": { "position": { "x": 0, "y": 0,    "z": 0 }, "scale": { "x": 1,    "y": 1,    "z": 1    } }, "easing": "easeOut" },
+    { "time": 0.4, "properties": { "position": { "x": 0, "y": 0.3,  "z": 0 }, "scale": { "x": 0.95, "y": 1.05, "z": 0.95 } }, "easing": "easeIn" },
+    { "time": 1,   "properties": { "position": { "x": 0, "y": 0,    "z": 0 }, "scale": { "x": 1,    "y": 1,    "z": 1    } }, "easing": "easeOut" }
+  ],
+  "settings": { "duration": 1, "loop": true, "autoPlay": true }
+}

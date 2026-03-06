@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "description": "EasyUse AR Editor — 沙發素材索引",
+  "category": "interior",
+  "subCategory": "sofa",
+  "label": "沙發",
+  "updatedAt": "2026-03-01",
+  "assets": [
+    {
+      "id": "sofa_4672348765",
+      "name": "沙發 A",
+      "file": "sofa_4672348765.glb",
+      "path": "/assets/models/interior/sofa/sofa_4672348765.glb",
+      "thumbnail": "/thumbnail/models/interior/sofa/sofa_4672348765.jpg",
+      "tags": ["沙發", "家具", "室內", "座椅"]
+    },
+    {
+      "id": "Sofa_574938y567",
+      "name": "沙發 B",
+      "file": "Sofa_574938y567.glb",
+      "path": "/assets/models/interior/sofa/Sofa_574938y567.glb",
+      "thumbnail": "/thumbnail/models/interior/sofa/Sofa_574938y567.jpg",
+      "tags": ["沙發", "家具", "室內", "座椅"]
+    },
+    {
+      "id": "sofa_multiple_s456735669",
+      "name": "多人沙發 B",
+      "file": "sofa_multiple_s456735669.glb",
+      "path": "/assets/models/interior/sofa/sofa_multiple_s456735669.glb",
+      "thumbnail": "/thumbnail/models/interior/sofa/sofa_multiple_s456735669.jpg",
+      "tags": ["沙發", "家具", "室內", "座椅", "多人"]
+    },
+    {
+      "id": "sofa_multiple_t647i87640",
+      "name": "多人沙發 C",
+      "file": "sofa_multiple_t647i87640.glb",
+      "path": "/assets/models/interior/sofa/sofa_multiple_t647i87640.glb",
+      "thumbnail": "/thumbnail/models/interior/sofa/sofa_multiple_t647i87640.jpg",
+      "tags": ["沙發", "家具", "室內", "座椅", "多人"]
+    }
+  ]
+}

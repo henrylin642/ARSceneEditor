@@ -1,0 +1,8 @@
+﻿/* EasyUse AR Editor - minimal global styles (MUI CssBaseline handles resets) */
+
+/* input number 去除上下箭頭 */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

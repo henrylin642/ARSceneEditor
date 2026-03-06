@@ -1,0 +1,34 @@
+{
+  "images": {
+    "confetti": [
+      { "file": "/assets/animation/particles_images/confetti_paper.png",   "label": "彩色紙片" },
+      { "file": "/assets/animation/particles_images/confetti_circle.png",  "label": "彩色圓點" },
+      { "file": "/assets/animation/particles_images/confetti_star.png",    "label": "彩色星形" }
+    ],
+    "fire": [
+      { "file": "/assets/animation/particles_images/fire_flame.png",  "label": "火焰" },
+      { "file": "/assets/animation/particles_images/fire_spark.png",  "label": "火花" },
+      { "file": "/assets/animation/particles_images/fire_smoke.png",  "label": "煙霧" }
+    ],
+    "snow": [
+      { "file": "/assets/animation/particles_images/snow_flake.png",   "label": "雪花臂" },
+      { "file": "/assets/animation/particles_images/snow_circle.png",  "label": "柔和圓" },
+      { "file": "/assets/animation/particles_images/snow_crystal.png", "label": "幾何晶體" }
+    ],
+    "rain": [
+      { "file": "/assets/animation/particles_images/rain_drop.png",   "label": "淚珠" },
+      { "file": "/assets/animation/particles_images/rain_line.png",   "label": "雨線" },
+      { "file": "/assets/animation/particles_images/rain_circle.png", "label": "水珠" }
+    ],
+    "bubble": [
+      { "file": "/assets/animation/particles_images/bubble_ring.png",  "label": "彩虹圈" },
+      { "file": "/assets/animation/particles_images/bubble_solid.png", "label": "漸層泡" },
+      { "file": "/assets/animation/particles_images/bubble_soft.png",  "label": "柔光圓" }
+    ],
+    "sparkle": [
+      { "file": "/assets/animation/particles_images/sparkle_star.png",    "label": "四角星" },
+      { "file": "/assets/animation/particles_images/sparkle_diamond.png", "label": "菱形" },
+      { "file": "/assets/animation/particles_images/sparkle_cross.png",   "label": "十字閃光" }
+    ]
+  }
+}

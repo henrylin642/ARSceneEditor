@@ -1,0 +1,12 @@
+{
+  "id": "fade_in",
+  "name": "淡入出現",
+  "category": "entrance",
+  "type": "object_animation",
+  "description": "物件從透明淡入",
+  "keyframes": [
+    { "time": 0, "properties": { "opacity": 0 }, "easing": "easeOut" },
+    { "time": 1, "properties": { "opacity": 1 }, "easing": "easeOut" }
+  ],
+  "settings": { "duration": 1.2, "loop": false, "autoPlay": true }
+}

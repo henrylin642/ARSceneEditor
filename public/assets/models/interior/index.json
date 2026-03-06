@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "description": "EasyUse AR Editor — 室內分類索引",
+  "category": "interior",
+  "label": "室內",
+  "updatedAt": "2026-03-01",
+  "subCategories": [
+    {
+      "name": "chair",
+      "label": "椅子",
+      "description": "各式椅子、座椅類家具",
+      "tags": ["椅子", "座椅", "家具", "室內"],
+      "path": "/assets/models/interior/chair",
+      "indexPath": "/assets/models/interior/chair/index.json",
+      "assetCount": 2
+    },
+    {
+      "name": "sofa",
+      "label": "沙發",
+      "description": "各式沙發與多人座椅類家具",
+      "tags": ["沙發", "座椅", "家具", "室內"],
+      "path": "/assets/models/interior/sofa",
+      "indexPath": "/assets/models/interior/sofa/index.json",
+      "assetCount": 4
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "pulse",
+  "name": "脈衝縮放",
+  "category": "attention",
+  "type": "object_animation",
+  "description": "物件心跳式縮放",
+  "keyframes": [
+    { "time": 0,    "properties": { "scale": { "x": 1,   "y": 1,   "z": 1   } }, "easing": "easeOut" },
+    { "time": 0.15, "properties": { "scale": { "x": 1.2, "y": 1.2, "z": 1.2 } }, "easing": "easeIn" },
+    { "time": 0.3,  "properties": { "scale": { "x": 1,   "y": 1,   "z": 1   } }, "easing": "easeOut" },
+    { "time": 0.45, "properties": { "scale": { "x": 1.1, "y": 1.1, "z": 1.1 } }, "easing": "easeIn" },
+    { "time": 1,    "properties": { "scale": { "x": 1,   "y": 1,   "z": 1   } }, "easing": "easeInOut" }
+  ],
+  "settings": { "duration": 1.5, "loop": true, "autoPlay": true }
+}

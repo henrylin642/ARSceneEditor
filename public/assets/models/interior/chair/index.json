@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "description": "EasyUse AR Editor — 椅子素材索引",
+  "category": "interior",
+  "subCategory": "chair",
+  "label": "椅子",
+  "updatedAt": "2026-03-01",
+  "assets": [
+    {
+      "id": "chair_modern_8a84c75258",
+      "name": "現代椅子 A",
+      "file": "chair_modern_8a84c75258.glb",
+      "path": "/assets/models/interior/chair/chair_modern_8a84c75258.glb",
+      "thumbnail": "/thumbnail/models/interior/chair/chair_modern_8a84c75258.jpg",
+      "tags": ["椅子", "家具", "室內", "座椅", "現代"]
+    },
+    {
+      "id": "chair_modern_8a84c75277",
+      "name": "現代椅子 B",
+      "file": "chair_modern_8a84c75277.glb",
+      "path": "/assets/models/interior/chair/chair_modern_8a84c75277.glb",
+      "thumbnail": "/thumbnail/models/interior/chair/chair_modern_8a84c75277.jpg",
+      "tags": ["椅子", "家具", "室內", "座椅", "現代"]
+    }
+  ]
+}

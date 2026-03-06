@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "description": "EasyUse AR Editor — 模型資產根目錄索引",
+  "updatedAt": "2026-03-01",
+  "categories": [
+    {
+      "name": "interior",
+      "label": "室內",
+      "description": "室內家具與裝飾物件",
+      "path": "/assets/models/interior",
+      "indexPath": "/assets/models/interior/index.json"
+    }
+  ]
+}

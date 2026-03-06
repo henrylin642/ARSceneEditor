@@ -1,0 +1,12 @@
+{
+  "id": "rotate_loop",
+  "name": "旋轉循環",
+  "category": "basic",
+  "type": "object_animation",
+  "description": "物件持續繞 Y 軸旋轉",
+  "keyframes": [
+    { "time": 0,   "properties": { "rotation": { "x": 0, "y": 0,   "z": 0 } }, "easing": "linear" },
+    { "time": 1,   "properties": { "rotation": { "x": 0, "y": 360, "z": 0 } }, "easing": "linear" }
+  ],
+  "settings": { "duration": 2, "loop": true, "autoPlay": true }
+}

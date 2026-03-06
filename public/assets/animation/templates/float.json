@@ -1,0 +1,13 @@
+{
+  "id": "float",
+  "name": "漂浮",
+  "category": "basic",
+  "type": "object_animation",
+  "description": "物件輕柔漂浮上下",
+  "keyframes": [
+    { "time": 0,   "properties": { "position": { "x": 0, "y": 0,    "z": 0 } }, "easing": "easeInOut" },
+    { "time": 0.5, "properties": { "position": { "x": 0, "y": 0.15, "z": 0 } }, "easing": "easeInOut" },
+    { "time": 1,   "properties": { "position": { "x": 0, "y": 0,    "z": 0 } }, "easing": "easeInOut" }
+  ],
+  "settings": { "duration": 2.5, "loop": true, "autoPlay": true }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "swing",
+  "name": "左右搖擺",
+  "category": "attention",
+  "type": "object_animation",
+  "description": "物件左右搖擺吸引目光",
+  "keyframes": [
+    { "time": 0,    "properties": { "rotation": { "x": 0, "y": 0,   "z": 0   } }, "easing": "easeInOut" },
+    { "time": 0.25, "properties": { "rotation": { "x": 0, "y": 0,   "z": 15  } }, "easing": "easeInOut" },
+    { "time": 0.75, "properties": { "rotation": { "x": 0, "y": 0,   "z": -15 } }, "easing": "easeInOut" },
+    { "time": 1,    "properties": { "rotation": { "x": 0, "y": 0,   "z": 0   } }, "easing": "easeInOut" }
+  ],
+  "settings": { "duration": 1, "loop": true, "autoPlay": true }
+}
