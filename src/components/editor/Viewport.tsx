@@ -10,6 +10,7 @@ import {
 import { useSceneStore } from '../../store/sceneStore'
 import SceneObjects from './SceneObjects'
 import SceneLights from './SceneLights'
+import PointCloudLayer from './PointCloudLayer'
 import { registerScene } from '../../utils/sceneRegistry'
 
 // ─── Scene Registrar：將 Three.js scene / renderer 登記到全域 registry ────────
@@ -25,7 +26,7 @@ function SceneRegistrar() {
 function FpsCounter() {
   const [fps, setFps] = useState(0)
   const frameCount = useRef(0)
-  const lastTime   = useRef(performance.now())
+  const lastTime = useRef(performance.now())
 
   useFrame(() => {
     frameCount.current++
@@ -34,7 +35,7 @@ function FpsCounter() {
     if (elapsed >= 500) {                          // 每 0.5 秒更新一次顯示
       setFps(Math.round((frameCount.current / elapsed) * 1000))
       frameCount.current = 0
-      lastTime.current   = now
+      lastTime.current = now
     }
   })
 
@@ -82,6 +83,9 @@ export default function Viewport() {
 
         {/* 燈光 */}
         <SceneLights light={light} />
+
+        {/* 點雲參照層（不可選取，作為空間背景） */}
+        <PointCloudLayer />
 
         {/* FPS 計數器：左上角 */}
         <FpsCounter />

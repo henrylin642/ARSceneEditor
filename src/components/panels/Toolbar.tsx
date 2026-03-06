@@ -10,13 +10,15 @@ import Popover from '@mui/material/Popover'
 import CircularProgress from '@mui/material/CircularProgress'
 import { useSceneStore } from '../../store/sceneStore'
 import type { TransformMode } from '../../store/sceneStore'
+import { usePointCloudStore } from '../../store/pointCloudStore'
 import { loadAnimationIndex, filterByType } from '../../services/animationCatalog'
 import type { AnimationTemplate } from '../../services/animationCatalog'
+import PointCloudDialog from '../dialogs/PointCloudDialog'
 
 const TRANSFORM_MODES: { mode: TransformMode; label: string; title: string; key: string }[] = [
-  { mode: 'translate', label: '↔ Move',   title: '移動 (W)',   key: 'w' },
-  { mode: 'rotate',    label: '↻ Rotate', title: '旋轉 (E)',   key: 'e' },
-  { mode: 'scale',     label: '⇲ Scale',  title: '縮放 (R)',   key: 'r' },
+  { mode: 'translate', label: '↔ Move', title: '移動 (W)', key: 'w' },
+  { mode: 'rotate', label: '↻ Rotate', title: '旋轉 (E)', key: 'e' },
+  { mode: 'scale', label: '⇲ Scale', title: '縮放 (R)', key: 'r' },
 ]
 
 export default function Toolbar({ onARPreview }: { onARPreview?: () => void } = {}) {
@@ -34,6 +36,10 @@ export default function Toolbar({ onARPreview }: { onARPreview?: () => void } = 
   const selectedObj = objects.find((o) => o.id === selectedId)
   const canDuplicate = !selectedObj || selectedObj.source !== 'particle' || particleCount < MAX_PARTICLES
 
+  // ─── 點雲對話框 ───
+  const [pointCloudDialogOpen, setPointCloudDialogOpen] = useState(false)
+  const hasPointCloud = usePointCloudStore((s) => !!s.pointCloud)
+
   // ─── WebXR AR 支援偵測（包含 webcam fallback）───
   // 'detecting' | 'xr' | 'webcam' | 'none'
   const [arMode, setArMode] = useState<'detecting' | 'xr' | 'webcam' | 'none'>('detecting')
@@ -46,14 +52,14 @@ export default function Toolbar({ onARPreview }: { onARPreview?: () => void } = 
     // Step 2: 检查 Webcam
     const checkWebcam = navigator.mediaDevices?.enumerateDevices
       ? navigator.mediaDevices.enumerateDevices()
-          .then((devices) => devices.some((d) => d.kind === 'videoinput'))
-          .catch(() => false)
+        .then((devices) => devices.some((d) => d.kind === 'videoinput'))
+        .catch(() => false)
       : Promise.resolve(false)
 
     Promise.all([checkXR, checkWebcam]).then(([xrOk, camOk]) => {
-      if (xrOk)       setArMode('xr')
+      if (xrOk) setArMode('xr')
       else if (camOk) setArMode('webcam')
-      else            setArMode('none')
+      else setArMode('none')
     })
   }, [])
 
@@ -102,7 +108,7 @@ export default function Toolbar({ onARPreview }: { onARPreview?: () => void } = 
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-}, [selectedId, canDuplicate, setTransformMode, toggleTransformSpace, undo, redo, removeObject, duplicateObject])
+  }, [selectedId, canDuplicate, setTransformMode, toggleTransformSpace, undo, redo, removeObject, duplicateObject])
 
   return (
     <Box sx={{
@@ -202,6 +208,29 @@ export default function Toolbar({ onARPreview }: { onARPreview?: () => void } = 
       </Popover>
 
       <Divider orientation="vertical" flexItem sx={{ mx: 0.5 }} />
+
+      {/* 空間掃描 / 點雲 */}
+      <Tooltip title={hasPointCloud ? '管理點雲 / 空間掃描' : '載入空間掃描點雲'}>
+        <Button
+          size="small"
+          variant="outlined"
+          onClick={() => setPointCloudDialogOpen(true)}
+          sx={{
+            minWidth: 0, px: 1.2,
+            borderColor: hasPointCloud ? 'rgba(96,165,250,0.5)' : 'divider',
+            color: hasPointCloud ? '#60a5fa' : 'text.secondary',
+            '&:hover': { borderColor: '#60a5fa', color: '#60a5fa' },
+          }}
+        >
+          🌐 {hasPointCloud ? 'Scan ✓' : 'Scan'}
+        </Button>
+      </Tooltip>
+      <PointCloudDialog
+        open={pointCloudDialogOpen}
+        onClose={() => setPointCloudDialogOpen(false)}
+      />
+
+      <Divider orientation="vertical" flexItem sx={{ mx: 0.5 }} />
       <Tooltip title={`切換座標空間 (X)\n目前：${transformSpace === 'world' ? 'Global（世界座標）' : 'Local（物件座標）'}`}>
         <ToggleButton
           value="local"
@@ -291,10 +320,10 @@ export default function Toolbar({ onARPreview }: { onARPreview?: () => void } = 
                 arMode === 'detecting'
                   ? '正在偵測裝置支援…'
                   : arMode === 'xr'
-                  ? '在 AR 中預覽場景（需 Android Chrome）'
-                  : arMode === 'webcam'
-                  ? '使用 Webcam 模擬 AR 預覽'
-                  : '未偵測到相機房，無法啟動 AR 預覽'
+                    ? '在 AR 中預覽場景（需 Android Chrome）'
+                    : arMode === 'webcam'
+                      ? '使用 Webcam 模擬 AR 預覽'
+                      : '未偵測到相機房，無法啟動 AR 預覽'
               }
             >
               <span>
